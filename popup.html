@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>KundliGhar — Nakshatra &amp; Rashi Calculator</title>
+  <style>
+    html, body { margin: 0; padding: 0; width: 420px; height: 540px; background: #fff8ee; color: #3a1a12; font: 13px/1.4 system-ui, sans-serif; overflow: hidden; }
+    .bar { display: flex; align-items: center; justify-content: space-between; padding: 8px 12px; border-bottom: 1px solid #e6d3b8; background: #fffdf8; }
+    .bar a { color: #b84d0e; font-weight: 700; text-decoration: none; }
+    .bar button { border: 1px solid #d9bf9d; background: #fff8ee; color: #3a1a12; border-radius: 999px; padding: 4px 10px; font-size: 12px; cursor: pointer; }
+    iframe { width: 100%; height: calc(100% - 39px); border: 0; display: block; }
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <a href="https://kundlighar.com" target="_blank" rel="noopener">KundliGhar · कुंडली घर</a>
+    <button id="lang" type="button">हिन्दी</button>
+  </div>
+  <iframe id="frame" src="https://kundlighar.com/embed/nakshatra?lang=en" title="KundliGhar Nakshatra Calculator"></iframe>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "KundliGhar — Free Vedic Nakshatra & Rashi Calculator",
+  "short_name": "KundliGhar",
+  "version": "1.0.0",
+  "description": "Instant, ad-free Vedic Moon sign (Rashi), birth Nakshatra, Pada and baby-name syllable (Namakshar) calculator in English & Hindi.",
+  "homepage_url": "https://kundlighar.com",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "KundliGhar — Free Vedic Nakshatra & Rashi Calculator",
+    "default_icon": {
+      "48": "icon-48.png",
+      "128": "icon-128.png"
+    }
+  },
+  "icons": {
+    "48": "icon-48.png",
+    "128": "icon-128.png"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "nakshatra@kundlighar.com",
+      "strict_min_version": "109.0"
+    }
+  }
+}
